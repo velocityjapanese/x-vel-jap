@@ -20152,7 +20152,28 @@
       "transliteration": "Kippu o kawanakereba narimasen.",
       "category": "Joy",
       "generated_at": "2026-11-28T11:26:07.128723"
+    },
+    {
+      "english": "How long does it take by train?",
+      "japanese": "電車でどのくらいかかりますか？",
+      "transliteration": "Densha de dono kurai kakarimasu ka?",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:02:38.726772"
+    },
+    {
+      "english": "I don't understand yet.",
+      "japanese": "まだよく分かりません。",
+      "transliteration": "Mada yoku wakarimasen.",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:02:38.726786"
+    },
+    {
+      "english": "Can you say that again?",
+      "japanese": "もう一度言ってもらえますか？",
+      "transliteration": "Mō ichido itte moraemasu ka?",
+      "category": "Perseverance",
+      "generated_at": "2026-11-28T18:02:38.726788"
     }
   ],
-  "last_updated": "2026-11-28T11:26:07.128725"
+  "last_updated": "2026-11-28T18:02:38.726790"
 }
