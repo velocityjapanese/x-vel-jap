@@ -20194,7 +20194,28 @@
       "transliteration": "Eki no mae de aimashō.",
       "category": "Positive Life",
       "generated_at": "2026-11-29T02:56:14.257584"
+    },
+    {
+      "english": "I will be back soon.",
+      "japanese": "すぐ戻ります。",
+      "transliteration": "Sugu modorimasu.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T11:35:53.052976"
+    },
+    {
+      "english": "Thank you for your help.",
+      "japanese": "助けてくれてありがとうございます。",
+      "transliteration": "Tasukete kurete arigatō gozaimasu.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T11:35:53.052986"
+    },
+    {
+      "english": "I am glad to hear that.",
+      "japanese": "それを聞いてうれしいです。",
+      "transliteration": "Sore o kiite ureshii desu.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T11:35:53.052989"
     }
   ],
-  "last_updated": "2026-11-29T02:56:14.257587"
+  "last_updated": "2026-11-29T11:35:53.052991"
 }
