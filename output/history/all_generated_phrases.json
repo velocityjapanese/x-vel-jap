@@ -20215,7 +20215,28 @@
       "transliteration": "Sore o kiite ureshii desu.",
       "category": "Hope",
       "generated_at": "2026-11-29T11:35:53.052989"
+    },
+    {
+      "english": "That sounds like a good idea.",
+      "japanese": "それはいい考えですね。",
+      "transliteration": "Sore wa ii kangae desu ne.",
+      "category": "Growth",
+      "generated_at": "2026-11-29T18:36:58.524072"
+    },
+    {
+      "english": "I will try my best.",
+      "japanese": "頑張ります。",
+      "transliteration": "Ganbarimasu.",
+      "category": "Growth",
+      "generated_at": "2026-11-29T18:36:58.524079"
+    },
+    {
+      "english": "Don't worry too much.",
+      "japanese": "あまり心配しないでください。",
+      "transliteration": "Amari shinpai shinaide kudasai.",
+      "category": "Growth",
+      "generated_at": "2026-11-29T18:36:58.524085"
     }
   ],
-  "last_updated": "2026-11-29T11:35:53.052991"
+  "last_updated": "2026-11-29T18:36:58.524088"
 }
