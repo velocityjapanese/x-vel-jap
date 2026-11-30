@@ -20236,7 +20236,28 @@
       "transliteration": "Amari shinpai shinaide kudasai.",
       "category": "Growth",
       "generated_at": "2026-11-29T18:36:58.524085"
+    },
+    {
+      "english": "We can do it together.",
+      "japanese": "一緒にできますよ。",
+      "transliteration": "Issho ni dekimasu yo.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T03:15:43.027024"
+    },
+    {
+      "english": "The weather is nice today.",
+      "japanese": "今日はいい天気ですね。",
+      "transliteration": "Kyō wa ii tenki desu ne.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T03:15:43.027030"
+    },
+    {
+      "english": "I want to learn more Japanese.",
+      "japanese": "もっと日本語を学びたいです。",
+      "transliteration": "Motto nihongo o manabitai desu.",
+      "category": "Happiness",
+      "generated_at": "2026-11-30T03:15:43.027032"
     }
   ],
-  "last_updated": "2026-11-29T18:36:58.524088"
+  "last_updated": "2026-11-30T03:15:43.027034"
 }
