@@ -20257,7 +20257,28 @@
       "transliteration": "Motto nihongo o manabitai desu.",
       "category": "Happiness",
       "generated_at": "2026-11-30T03:15:43.027032"
+    },
+    {
+      "english": "Please write it down for me.",
+      "japanese": "書いてもらえますか？",
+      "transliteration": "Kaite moraemasu ka?",
+      "category": "Wisdom",
+      "generated_at": "2026-11-30T13:00:52.436107"
+    },
+    {
+      "english": "I am sorry I am late.",
+      "japanese": "遅れてすみません。",
+      "transliteration": "Okurete sumimasen.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-30T13:00:52.436114"
+    },
+    {
+      "english": "Where can I find a pharmacy?",
+      "japanese": "薬局はどこにありますか？",
+      "transliteration": "Yakkyoku wa doko ni arimasu ka?",
+      "category": "Wisdom",
+      "generated_at": "2026-11-30T13:00:52.436115"
     }
   ],
-  "last_updated": "2026-11-30T03:15:43.027034"
+  "last_updated": "2026-11-30T13:00:52.436117"
 }
