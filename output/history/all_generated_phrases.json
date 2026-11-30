@@ -20278,7 +20278,28 @@
       "transliteration": "Yakkyoku wa doko ni arimasu ka?",
       "category": "Wisdom",
       "generated_at": "2026-11-30T13:00:52.436115"
+    },
+    {
+      "english": "This bag is too expensive.",
+      "japanese": "このかばんは高すぎます。",
+      "transliteration": "Kono kaban wa takasugimasu.",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:13:47.976877"
+    },
+    {
+      "english": "Do you have this in another color?",
+      "japanese": "これの別の色はありますか？",
+      "transliteration": "Kore no betsu no iro wa arimasu ka?",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:13:47.976884"
+    },
+    {
+      "english": "I would like some water, please.",
+      "japanese": "お水をお願いします。",
+      "transliteration": "Omizu o onegaishimasu.",
+      "category": "Directions",
+      "generated_at": "2026-11-30T23:13:47.976888"
     }
   ],
-  "last_updated": "2026-11-30T13:00:52.436117"
+  "last_updated": "2026-11-30T23:13:47.976889"
 }
