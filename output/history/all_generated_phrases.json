@@ -20299,7 +20299,28 @@
       "transliteration": "Omizu o onegaishimasu.",
       "category": "Directions",
       "generated_at": "2026-11-30T23:13:47.976888"
+    },
+    {
+      "english": "The bill, please.",
+      "japanese": "お会計をお願いします。",
+      "transliteration": "Okaikei o onegaishimasu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-01T10:32:54.368772"
+    },
+    {
+      "english": "I am allergic to peanuts.",
+      "japanese": "ピーナッツアレルギーがあります。",
+      "transliteration": "Pīnattsu arerugī ga arimasu.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-01T10:32:54.368780"
+    },
+    {
+      "english": "My wallet was stolen.",
+      "japanese": "財布を盗まれました。",
+      "transliteration": "Saifu o nusumaremashita.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-01T10:32:54.368782"
     }
   ],
-  "last_updated": "2026-11-30T23:13:47.976889"
+  "last_updated": "2026-12-01T10:32:54.368784"
 }
