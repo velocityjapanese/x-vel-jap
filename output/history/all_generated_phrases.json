@@ -20320,7 +20320,28 @@
       "transliteration": "Saifu o nusumaremashita.",
       "category": "Forgiveness",
       "generated_at": "2026-12-01T10:32:54.368782"
+    },
+    {
+      "english": "May I sit here?",
+      "japanese": "ここに座ってもいいですか？",
+      "transliteration": "Koko ni suwatte mo ii desu ka?",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T20:32:28.084629"
+    },
+    {
+      "english": "I am here on vacation.",
+      "japanese": "休暇で来ました。",
+      "transliteration": "Kyūka de kimashita.",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T20:32:28.084636"
+    },
+    {
+      "english": "Could you take a photo of us?",
+      "japanese": "写真を撮ってもらえますか？",
+      "transliteration": "Shashin o totte moraemasu ka?",
+      "category": "Friendship",
+      "generated_at": "2026-12-01T20:32:28.084638"
     }
   ],
-  "last_updated": "2026-12-01T10:32:54.368784"
+  "last_updated": "2026-12-01T20:32:28.084640"
 }
