@@ -20362,7 +20362,28 @@
       "transliteration": "Kyō wa totemo tanoshikatta desu.",
       "category": "Balance",
       "generated_at": "2026-12-02T07:42:19.184820"
+    },
+    {
+      "english": "Let's go home together.",
+      "japanese": "一緒に帰りましょう。",
+      "transliteration": "Issho ni kaerimashō.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:21:59.679648"
+    },
+    {
+      "english": "Good luck with your work.",
+      "japanese": "お仕事頑張ってください。",
+      "transliteration": "Oshigoto ganbatte kudasai.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:21:59.679662"
+    },
+    {
+      "english": "I hope you feel better soon.",
+      "japanese": "早く良くなりますように。",
+      "transliteration": "Hayaku yoku narimasu yō ni.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-02T17:21:59.679667"
     }
   ],
-  "last_updated": "2026-12-02T07:42:19.184822"
+  "last_updated": "2026-12-02T17:21:59.679671"
 }
