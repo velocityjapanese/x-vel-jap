@@ -20341,7 +20341,28 @@
       "transliteration": "Shashin o totte moraemasu ka?",
       "category": "Friendship",
       "generated_at": "2026-12-01T20:32:28.084638"
+    },
+    {
+      "english": "Which one is popular?",
+      "japanese": "どれが人気ですか？",
+      "transliteration": "Dore ga ninki desu ka?",
+      "category": "Balance",
+      "generated_at": "2026-12-02T07:42:19.184801"
+    },
+    {
+      "english": "I will have the same thing.",
+      "japanese": "同じものをお願いします。",
+      "transliteration": "Onaji mono o onegaishimasu.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T07:42:19.184818"
+    },
+    {
+      "english": "It was a lot of fun today.",
+      "japanese": "今日はとても楽しかったです。",
+      "transliteration": "Kyō wa totemo tanoshikatta desu.",
+      "category": "Balance",
+      "generated_at": "2026-12-02T07:42:19.184820"
     }
   ],
-  "last_updated": "2026-12-01T20:32:28.084640"
+  "last_updated": "2026-12-02T07:42:19.184822"
 }
