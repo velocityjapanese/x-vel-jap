@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Weather",
     "Travel",
     "Nature",
     "Numbers",
@@ -26,7 +25,8 @@
     "Sports",
     "Strength",
     "Joy",
-    "Emergency"
+    "Emergency",
+    "Inspiration"
   ],
-  "last_updated": "2026-12-27T16:51:56.512194"
+  "last_updated": "2026-12-28T02:00:27.610084"
 }
